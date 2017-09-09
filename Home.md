@@ -1,0 +1,3 @@
+Welcome to the tt wiki!
+
+TT means Time Tracker. It will be an easy to use tool to keep track of the minutes I spend during my work days. I want a dead simple C programm that fits well into the UNIX command line tool box. The code should be simple but not unnecessarily stupid. Usage is cli. There is no hidden state except the locked file it works on, therefore calling herds of it from scripts should work just fine. The file format is a simple csv. Being that simple should give it a longer live span than the other time tracker apps I've used in my live. They are all dead and gone. Some just died with their GUI desktop environments or didn't even survive the evolution of the GUI toolkits they used. Dead simple C on UNIX cli still lives on. That's what I want.
